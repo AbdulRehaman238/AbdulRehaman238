@@ -105,3 +105,22 @@ Thanks for visiting my profile! 😊
 - Identifies news articles as Real or Fake.
 
 **Technologies:** Python, Pandas, Scikit-learn, Machine Learning.
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/abdul-rehaman-shaik-37ab802a4/)
+- 📧 Email: shaikabdulrehaman238@gmail.com
+
+## 🎯 2027 Goals
+
+- Strengthen Python and Java programming.
+- Learn Full Stack Development.
+- Build AI-powered applications.
+- Improve Machine Learning skills.
+- Contribute to open-source projects.
+- Prepare for software development and AI/ML internships.
+
+---
+
+⭐ Learning every day. Building every day. Growing every day.
+
+Thanks for visiting my profile! 😊
