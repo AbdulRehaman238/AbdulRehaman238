@@ -96,6 +96,3 @@ Thanks for visiting my profile! 😊
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulRehaman238&layout=compact&theme=tokyonight)
 
-## 📈 Contribution Graph
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AbdulRehaman238&theme=tokyo-night)
