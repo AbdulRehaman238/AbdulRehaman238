@@ -96,3 +96,12 @@ Thanks for visiting my profile! 😊
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulRehaman238&layout=compact&theme=tokyonight)
 
+## 🚀 Featured Projects
+
+### 1. Fake News Detection
+- Built using Python and Machine Learning.
+- Uses TF-IDF Vectorization for text processing.
+- Uses Passive Aggressive Classifier for prediction.
+- Identifies news articles as Real or Fake.
+
+**Technologies:** Python, Pandas, Scikit-learn, Machine Learning.
